@@ -1,0 +1,152 @@
+﻿@model GraduateJobPortal.Models.RegisterViewModel
+@{
+    ViewBag.Title = "Register";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+    body, html {
+        height: 100%;
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: url('https://images.unsplash.com/photo-1521790361543-f645cf042ec4?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+        background-size: cover;
+    }
+
+    .overlay {
+        background-color: rgba(0, 0, 0, 0.45);
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .card-register {
+        background-color: rgba(255, 255, 255, 0.97);
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        max-width: 550px;
+        width: 100%;
+        padding: 3rem 2rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .card-register h2 {
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+    .form-control, .form-select {
+        border-radius: 8px;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+    }
+
+    .btn-primary {
+        background: #0077b6;
+        border: none;
+        transition: background 0.3s ease;
+    }
+
+        .btn-primary:hover {
+            background: #023e8a;
+        }
+
+    .eye-toggle {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: #7f8c8d;
+    }
+</style>
+
+<div class="overlay">
+    <div class="card-register">
+
+        <div class="text-center mb-4">
+            <h2>🎓 Join Our Graduate Jobs Portal</h2>
+            <p class="tagline">Apply for jobs, upload your CV, and connect with recruiters.</p>
+        </div>
+
+        @using (Html.BeginForm("Register", "Account", FormMethod.Post, new { enctype = "multipart/form-data", @class = "needs-validation", novalidate = "novalidate" }))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                @Html.LabelFor(m => m.FullName, new { @class = "form-label fw-semibold" })
+                @Html.TextBoxFor(m => m.FullName, new { @class = "form-control", placeholder = "John Doe" })
+                @Html.ValidationMessageFor(m => m.FullName, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="mb-3">
+                @Html.LabelFor(m => m.PhoneNumber, new { @class = "form-label fw-semibold" })
+                @Html.TextBoxFor(m => m.PhoneNumber, new { @class = "form-control", placeholder = "+27 123 456 7890" })
+                @Html.ValidationMessageFor(m => m.PhoneNumber, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="mb-3">
+                @Html.LabelFor(m => m.Email, new { @class = "form-label fw-semibold" })
+                @Html.TextBoxFor(m => m.Email, new { @class = "form-control", placeholder = "you@example.com" })
+                @Html.ValidationMessageFor(m => m.Email, "", new { @class = "text-danger small" })
+            </div>
+
+            <!-- Password with eye toggle -->
+            <div class="mb-3 position-relative">
+                @Html.LabelFor(m => m.Password, new { @class = "form-label fw-semibold" })
+                @Html.PasswordFor(m => m.Password, new { @class = "form-control", id = "PasswordField", placeholder = "Enter password" })
+                <span class="fa fa-eye eye-toggle" onclick="togglePassword('PasswordField')"></span>
+                @Html.ValidationMessageFor(m => m.Password, "", new { @class = "text-danger small" })
+            </div>
+
+            <!-- Confirm password -->
+            <div class="mb-3 position-relative">
+                @Html.LabelFor(m => m.ConfirmPassword, new { @class = "form-label fw-semibold" })
+                @Html.PasswordFor(m => m.ConfirmPassword, new { @class = "form-control", id = "ConfirmPasswordField", placeholder = "Confirm password" })
+                <span class="fa fa-eye eye-toggle" onclick="togglePassword('ConfirmPasswordField')"></span>
+                @Html.ValidationMessageFor(m => m.ConfirmPassword, "", new { @class = "text-danger small" })
+            </div>
+
+            <!-- Role -->
+            <div class="mb-3">
+                @Html.LabelFor(m => m.Role, new { @class = "form-label fw-semibold" })
+                @Html.DropDownListFor(
+                    m => m.Role,
+                    new SelectList(new[] { "Graduate", "Recruiter", "Admin" }, selectedValue: Model.Role),
+                    "Select Account Type",
+                    new { @class = "form-select form-select-lg" }
+                )
+                @Html.ValidationMessageFor(m => m.Role, "", new { @class = "text-danger small" })
+            </div>
+
+            <!-- CV Upload -->
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Upload CV (PDF/DOCX)</label>
+                <input type="file" name="CVFile" class="form-control" accept=".pdf,.doc,.docx" />
+                <small class="form-text text-muted">Only PDF or Word documents are allowed.</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold rounded-3">
+                Register
+            </button>
+
+            <div class="text-center mt-3">
+                <p class="small text-muted">
+                    Already have an account?
+                    <a href="@Url.Action("Login", "Account")" class="text-primary fw-semibold">Login here</a>
+                </p>
+            </div>
+        }
+    </div>
+</div>
+
+<script>
+    function togglePassword(fieldId) {
+        var x = document.getElementById(fieldId);
+        x.type = (x.type === "password") ? "text" : "password";
+    }
+</script>

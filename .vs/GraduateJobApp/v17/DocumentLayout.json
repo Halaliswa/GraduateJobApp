@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|c:\\users\\halal\\desktop\\apdp\\graduatejobapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\migrations\\202509262209016_initalcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:migrations\\202509262209016_initalcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\views\\graduate\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:views\\graduate\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\controllers\\graduatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:controllers\\graduatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\views\\recruiter\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:views\\recruiter\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\controllers\\recruitercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:controllers\\recruitercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:models\\identitymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\models\\recruiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:models\\recruiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\app_start\\startup.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{845A4CD6-51CF-4584-BE05-A6CFC671834D}|GraduateJobApp.csproj|solutionrelative:app_start\\startup.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T22:11:10.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "202509262209016_InitalCreate.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Migrations\\202509262209016_InitalCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\202509262209016_InitalCreate.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Migrations\\202509262209016_InitalCreate.cs",
+              "RelativeToolTip": "Migrations\\202509262209016_InitalCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:09:07.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:07:45.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Graduate\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Graduate\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Graduate\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Graduate\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T22:06:48.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Recruiter\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Recruiter\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Recruiter\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Recruiter\\Dashboard.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswBsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T22:05:12.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RecruiterController.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\RecruiterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RecruiterController.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\RecruiterController.cs",
+              "RelativeToolTip": "Controllers\\RecruiterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T22:04:00.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T22:02:46.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GraduateController.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\GraduateController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GraduateController.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\GraduateController.cs",
+              "RelativeToolTip": "Controllers\\GraduateController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:59:05.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:54:51.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "Models\\AccountViewModels.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAywGUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:49:40.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAANYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:46:20.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IdentityModels.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Models\\IdentityModels.cs",
+              "RelativeDocumentMoniker": "Models\\IdentityModels.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Models\\IdentityModels.cs",
+              "RelativeToolTip": "Models\\IdentityModels.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA6wCMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:38:31.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Startup.Auth.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\App_Start\\Startup.Auth.cs",
+              "RelativeDocumentMoniker": "App_Start\\Startup.Auth.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\App_Start\\Startup.Auth.cs",
+              "RelativeToolTip": "App_Start\\Startup.Auth.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:35:49.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Recruiter.cs",
+              "DocumentMoniker": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Models\\Recruiter.cs",
+              "RelativeDocumentMoniker": "Models\\Recruiter.cs",
+              "ToolTip": "C:\\Users\\halal\\Desktop\\APDP\\GraduateJobApp\\Models\\Recruiter.cs",
+              "RelativeToolTip": "Models\\Recruiter.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA2wBUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:28:02.419Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

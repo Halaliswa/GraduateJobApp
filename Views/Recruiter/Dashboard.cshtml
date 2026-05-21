@@ -1,0 +1,38 @@
+﻿@model IEnumerable<GraduateJobApp.Models.JobPost>
+
+@{
+    ViewBag.Title = "Recruiter Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Recruiter Dashboard</h2>
+
+    <div class="mb-3">
+        <a href="@Url.Action("CreateJob")" class="btn btn-primary">Post New Job</a>
+    </div>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Job Title</th>
+                <th>Description</th>
+                <th>Applications</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var job in Model)
+            {
+                <tr>
+                    <td>@job.JobTitle</td>
+                    <td>@job.Description</td>
+                    <td>@job.Applications?.Count() ?? 0</td>
+                    <td>
+                        <a href="@Url.Action("JobApplications", new { jobId = job.Id })" class="btn btn-sm btn-success">View Applications</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

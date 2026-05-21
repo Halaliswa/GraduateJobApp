@@ -1,0 +1,72 @@
+﻿@model GraduateJobApp.Models.Graduate
+
+@{
+    ViewBag.Title = "Graduate Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2>Welcome, @Model.FullName</h2>
+
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card p-3 mb-3">
+                <h5>Profile Info</h5>
+                <p><strong>Phone:</strong> @Model.Phone</p>
+                <p><strong>Education:</strong> @Model.Education</p>
+                <p><strong>Skills:</strong> @Model.Skills</p>
+                <a href="@Url.Action("EditProfile")" class="btn btn-primary btn-sm">Edit Profile</a>
+            </div>
+
+            <div class="card p-3 mb-3">
+                <h5>CV</h5>
+                @if (Model.CVs != null && Model.CVs.Any())
+                {
+                    <ul>
+                        @foreach (var cv in Model.CVs)
+                        {
+                            <li>
+                                <a href="@cv.FileUrl" target="_blank">@cv.FileName</a>
+                            </li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p>No CV uploaded yet.</p>
+                }
+                <a href="@Url.Action("UploadCV")" class="btn btn-warning btn-sm">Upload CV</a>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card p-3 mb-3">
+                <h5>Applied Jobs</h5>
+                @if (Model.Applications != null && Model.Applications.Any())
+                {
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>Job Title</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var app in Model.Applications)
+                            {
+                                <tr>
+                                    <td>@app.JobPost.Title</td>
+                                    <td>@app.Status</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <p>You haven't applied to any jobs yet.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>

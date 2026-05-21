@@ -1,0 +1,50 @@
+﻿@{
+    ViewBag.Title = "Admin Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Admin Dashboard</h2>
+
+    <div class="row">
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Users</h5>
+                    <h3>@ViewBag.TotalUsers</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Recruiters</h5>
+                    <h3>@ViewBag.TotalRecruiters</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Graduates</h5>
+                    <h3>@ViewBag.TotalGraduates</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-white bg-info mb-3">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Job Posts</h5>
+                    <h3>@ViewBag.TotalJobs</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <a href="@Url.Action("ManageUsers")" class="btn btn-primary me-2">Manage Users</a>
+        <a href="@Url.Action("ManageRecruiters")" class="btn btn-success me-2">Manage Recruiters</a>
+        <a href="@Url.Action("ManageGraduates")" class="btn btn-warning me-2">Manage Graduates</a>
+        <a href="@Url.Action("SubscriptionPlans")" class="btn btn-info">Subscription Plans</a>
+    </div>
+</div>
